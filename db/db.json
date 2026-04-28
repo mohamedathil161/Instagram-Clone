@@ -1,0 +1,37 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "username": "john_doe",
+      "image": "https://via.placeholder.com/600x400",
+      "caption": "Enjoying the sunny day!",
+      "likes": 120,
+      "comments": [
+        {
+          "id": 1,
+          "username": "jane_smith",
+          "text": "Looks amazing!"
+        },
+        {
+          "id": 2,
+          "username": "alex_lee",
+          "text": "Wish I was there!"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "username": "emily_clark",
+      "image": "https://via.placeholder.com/600x400",
+      "caption": "Had a great weekend with friends!",
+      "likes": 85,
+      "comments": [
+        {
+          "id": 1,
+          "username": "michael_brown",
+          "text": "Looks like fun!"
+        }
+      ]
+    }
+  ]
+}
